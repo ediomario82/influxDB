@@ -5,7 +5,7 @@ Befehle:
 
 Setup InfluxDB:
 
- // apt update && apt upgrade
+ apt update && apt upgrade
 
 wget -q https://repos.influxdata.com/influxdata-archive_compat.key
 
